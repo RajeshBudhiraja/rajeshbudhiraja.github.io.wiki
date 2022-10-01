@@ -3,3 +3,4 @@
 ![WidgetExtension](https://user-images.githubusercontent.com/45317911/193366564-9b3b020b-e6e7-4a8d-8ea1-da5205eae758.png)
 
 <img width="416" alt="Bheem" src="https://user-images.githubusercontent.com/45317911/193402910-0f727351-8f9b-4059-84ce-0b58a3112f7d.png">
+<img width="399" alt="Screenshot 2022-10-01 at 7 40 28 PM" src="https://user-images.githubusercontent.com/45317911/193413543-6dcaa62e-ff60-40ee-9fd7-0c18f45516f2.png">
